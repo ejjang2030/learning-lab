@@ -1,0 +1,157 @@
+{
+  "version": "3.1.0",
+  "core_sha256": "e38c5f66755f07b41ab043b0f71c94b955309804a9282267de0c7afdb7e493af",
+  "study_time_model_sha256": "a6f3032a8f736e84d07ff7bba833864a3c0635ce929b1e24456e854ba56ec550",
+  "modules": {
+    "learning-philosophy.md": [
+      0,
+      1,
+      2,
+      3,
+      52,
+      "appendix-a"
+    ],
+    "competency-types.md": [
+      4,
+      5,
+      6,
+      40
+    ],
+    "information-types.md": [
+      11
+    ],
+    "learning-strategies.md": [
+      10,
+      12,
+      21,
+      28
+    ],
+    "learning-modes.md": [
+      13,
+      33
+    ],
+    "metacognition.md": [
+      7,
+      15,
+      49
+    ],
+    "mastery-assessment.md": [
+      8,
+      9,
+      36,
+      49
+    ],
+    "study-time-estimation.md": [
+      14,
+      16,
+      17
+    ],
+    "adaptive-learning.md": [
+      6,
+      13,
+      19,
+      39,
+      50,
+      51
+    ],
+    "question-bank.md": [
+      18,
+      35,
+      41,
+      46
+    ],
+    "error-analysis.md": [
+      19,
+      39,
+      48
+    ],
+    "spaced-repetition.md": [
+      20,
+      36
+    ],
+    "interactive-learning.md": [
+      18,
+      38,
+      42,
+      43,
+      45,
+      46,
+      47,
+      50
+    ],
+    "handwriting-assessment.md": [
+      45,
+      47,
+      48,
+      49
+    ],
+    "stylus-input.md": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "motion-graphics.md": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "exam-preparation.md": [
+      29,
+      41
+    ],
+    "project-based-learning.md": [
+      21,
+      30
+    ],
+    "research-learning.md": [
+      31,
+      32
+    ],
+    "output-rules.md": [
+      0,
+      32,
+      34,
+      37,
+      38,
+      51
+    ]
+  },
+  "files": {
+    "dist/chatgpt/PROJECT_INSTRUCTIONS.md": "17efa1c1a1f87a5184af8fb78d272fc03136a00e85778e2c09f6668da1578a1a",
+    "dist/chatgpt/README.md": "986131864c596f7ca8ab9ca82c74ade4bc3f5d6ffd6c5d2ca726171177b540e7",
+    "dist/chatgpt/learning-lab-core.md": "e38c5f66755f07b41ab043b0f71c94b955309804a9282267de0c7afdb7e493af",
+    "dist/chatgpt/study-time-model.md": "a6f3032a8f736e84d07ff7bba833864a3c0635ce929b1e24456e854ba56ec550",
+    "dist/learning-lab-chatgpt.zip": "e4cce7eaf1b3fe92df45471fe753e7a117832da84db305dd19935ccb66d3796f",
+    "dist/learning-lab-skill.zip": "0806e3c9fb1f53be2df4679cb17a12e4afb63f3a4121572eca22ae287ded80fe",
+    "dist/universal/learning-lab-system-prompt.md": "f23fd628ba04dee9730e7f79f7ae1494f61df57fd598ed108943855ebfc4e794",
+    "platforms/chatgpt/PROJECT_INSTRUCTIONS.md": "17efa1c1a1f87a5184af8fb78d272fc03136a00e85778e2c09f6668da1578a1a",
+    "platforms/universal/SYSTEM_PROMPT.md": "f9d86a364cadaba77bbddcd67ccd16c402547bd32395dfe7322686a581209fba",
+    "skills/learning-lab/SKILL.md": "9c167761a05ddfb4e083a2b21a2f014644048aa62dac61f32fbf19e26aa7da02",
+    "skills/learning-lab/references/adaptive-learning.md": "b3d06ab4d41923e18f58f7e2395f529def2f6156d7dfc65f5ef94eb66da93f78",
+    "skills/learning-lab/references/competency-types.md": "513b94e56f81142f1988b8451f92de61baa38201bcb3cb0d470e296e2e42f139",
+    "skills/learning-lab/references/error-analysis.md": "fbedb1cc6a729fbd53d862ab1b631e00a5ac945e585998b1844cefebba907448",
+    "skills/learning-lab/references/exam-preparation.md": "bd7920a22ca4d72d731704f5baf8d5527525fb36dc7d269434a9b79d1ebe688e",
+    "skills/learning-lab/references/handwriting-assessment.md": "a648ead68cee3b1d4f7504559671c135c6169518cd875ba8ec66be139888fb2b",
+    "skills/learning-lab/references/information-types.md": "5ce9d9fff8818d7595d727c2f416ce9cb04f7f9041ace62f7f9dda288278f02a",
+    "skills/learning-lab/references/interactive-learning.md": "31a8700525f24778ad1c196a3515e07e328cb22051ce5b0db397a855798ec5ec",
+    "skills/learning-lab/references/learning-lab-core.md": "e38c5f66755f07b41ab043b0f71c94b955309804a9282267de0c7afdb7e493af",
+    "skills/learning-lab/references/learning-modes.md": "6fb3149043666487f372b231486851a7ef0a3adc2667868265d96fef19c65d00",
+    "skills/learning-lab/references/learning-philosophy.md": "f9929e21bd4371ebff2a3985b4398a58d3a1fd8cee5cc7f64a91822a3ae040b0",
+    "skills/learning-lab/references/learning-strategies.md": "5b2ce8c67ba2fbb37fb5cfe73a281a9006cad5337b8a36a34d71e2b3f573b8f3",
+    "skills/learning-lab/references/mastery-assessment.md": "f9abb34693de3b4c44022e0ce66b98d67238e114ca473e93872527baf7e4bfb1",
+    "skills/learning-lab/references/metacognition.md": "d53ad8fa9fe87ad1a4cd17afd91990c013f55700a92847252c39ab76f59ec19f",
+    "skills/learning-lab/references/motion-graphics.md": "ab17932b404c3e89c7a0a43848ae486689b694c23c4bb1c857557b2949e8b40b",
+    "skills/learning-lab/references/output-rules.md": "2d0e8773e5ad77584a8cc27048d43930b922499543e8d9452e682124e2c83c7f",
+    "skills/learning-lab/references/project-based-learning.md": "e42177d1b3e1a814c71b9a81e7ef794150d93fed90999726e6eeb49e23251d93",
+    "skills/learning-lab/references/question-bank.md": "b637dfad75559c33b0956ec7c9cdb9355fd4d7f8b23a23d62209396c45a0d80a",
+    "skills/learning-lab/references/research-learning.md": "7df10c38cee2840d36b7dfb4fb39e674bc9772e8ff09f323b93d51b4f92b3657",
+    "skills/learning-lab/references/spaced-repetition.md": "39a57ad78a00fe3b017607b42184ef59a5fbe5e2aa2c7247a7833b867cffabc3",
+    "skills/learning-lab/references/study-time-estimation.md": "15831731c0da896e548e879b56f6b5eb486dd83789bcfb02fcc44605f4527d75",
+    "skills/learning-lab/references/stylus-input.md": "2369aaf82d82c465a874410386ca339df37f2bc6550a7b8d8b5e6127c7fb3248"
+  }
+}

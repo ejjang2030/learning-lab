@@ -167,7 +167,7 @@ learning-lab/
 python3 scripts/build.py
 python3 scripts/build.py --check
 python3 scripts/validate.py
-python3 -m unittest discover -s tests -p 'test-*.py'
+python3 tests/test-tooling.py
 ```
 
 Python 3.10 이상과 표준 라이브러리만 사용합니다. 빌드는 동일 입력에서 동일 파일·ZIP을 만듭니다. [개발자 안내](docs/developer-guide.md), [CHANGELOG](CHANGELOG.md).

@@ -90,6 +90,38 @@ class PackagingTests(unittest.TestCase):
         for name, expected in manifest['files'].items():
             self.assertEqual(expected, build.sha(outputs[name]))
 
+    def test_obsolete_managed_output_detected(self):
+        outputs = build.render(self.root)
+        obsolete = self.root / 'dist/obsolete-release.zip'
+        obsolete.parent.mkdir(parents=True, exist_ok=True)
+        obsolete.write_bytes(b'old-release')
+        self.assertIn('dist/obsolete-release.zip', build.stale_files(self.root, outputs))
+
+    def test_korean_and_repeated_heading_anchors(self):
+        (self.root / 'korean.md').write_text('# 학습 기록\n# 학습 기록\n', encoding='utf-8')
+        (self.root / 'korean-links.md').write_text(
+            '[first](korean.md#학습-기록)\n[second](korean.md#학습-기록-1)\n', encoding='utf-8')
+        self.assertFalse(any('korean' in error for error in validate.link_errors(self.root)))
+
+    def test_version_propagates_to_all_entrypoints(self):
+        (self.root / 'VERSION').write_text('3.2.1\n', encoding='utf-8')
+        outputs = build.render(self.root)
+        self.assertIn(b'version: "3.2.1"', outputs[build.CORE])
+        self.assertIn(b'version: "3.2.1"', outputs[build.SKILL])
+        for name in ['platforms/chatgpt/PROJECT_INSTRUCTIONS.md', 'platforms/universal/SYSTEM_PROMPT.md']:
+            self.assertIn(b'Learning Lab 3.2.1', outputs[name])
+
+    def test_skill_archive_contains_every_local_reference(self):
+        import re
+        outputs = build.render(self.root)
+        with zipfile.ZipFile(io.BytesIO(outputs['dist/learning-lab-skill.zip'])) as archive:
+            skill = archive.read('learning-lab/SKILL.md').decode()
+            targets = re.findall(r'\]\((references/[^)]+)\)', skill)
+            self.assertTrue(targets)
+            for target in targets:
+                self.assertIn('learning-lab/' + target, archive.namelist())
+            self.assertEqual((self.root / 'LICENSE').read_bytes(), archive.read('learning-lab/LICENSE'))
+
     def test_privacy_findings_do_not_echo_values(self):
         fake = 'test' + '@' + 'example.invalid'
         (self.root / 'private-example.md').write_text(fake, encoding='utf-8')

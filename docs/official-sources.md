@@ -11,5 +11,6 @@
 | [ChatGPT file uploads](https://help.openai.com/en/articles/8555545-file-uploads-faq) | 첨부 파일 활용과 계정별 제약의 확인 경로 |
 | [Claude Code Skills](https://code.claude.com/docs/en/skills) | 개인/프로젝트 경로, `/이름` 호출, 자동 선택, 로컬과 클라우드 차이 |
 | [SPDX MIT](https://spdx.org/licenses/MIT.html) | 사용자 선택에 따른 표준 MIT 허가문과 고지 유지 조건 |
+| [GitHub commit email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) | 저장소별 작성자 이메일 설정, noreply 주소, 기존 커밋에는 소급되지 않는 점 |
 
 학습 방법론 자체의 효과, HyperFrames API, Remotion API, 태블릿 입력, 손글씨 판독의 실제 정확도는 이번 공식 문서 확인 범위에 포함하지 않았다. 향후 실제 기능을 구현할 때 해당 버전의 공식 문서를 확인한다.

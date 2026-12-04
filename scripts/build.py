@@ -116,8 +116,16 @@ def render(root: Path = ROOT) -> dict[str, bytes]:
                   f'섹션 {", ".join(map(str, selection))}을 그대로 추출했다. '
                   '이 파일을 직접 수정하지 않는다.\n\n')
         outputs[REFS + name + '.md'] = (header + ''.join(sections[str(s)] for s in selection)).encode()
-    instructions = (root / 'platforms/chatgpt/PROJECT_INSTRUCTIONS.md').read_bytes()
-    prompt = (root / 'platforms/universal/SYSTEM_PROMPT.md').read_text(encoding='utf-8')
+    platform_inputs = {}
+    for name in ['platforms/chatgpt/PROJECT_INSTRUCTIONS.md', 'platforms/universal/SYSTEM_PROMPT.md']:
+        text = (root / name).read_text(encoding='utf-8')
+        text, count = re.subn(r'Learning Lab \d+\.\d+\.\d+', 'Learning Lab ' + version, text, count=1)
+        if count != 1:
+            raise ValueError('Missing platform version: ' + name)
+        platform_inputs[name] = text.encode()
+    outputs.update(platform_inputs)
+    instructions = platform_inputs['platforms/chatgpt/PROJECT_INSTRUCTIONS.md']
+    prompt = platform_inputs['platforms/universal/SYSTEM_PROMPT.md'].decode()
     time_model = (root / (REFS + 'study-time-model.md')).read_bytes()
     outputs['dist/chatgpt/learning-lab-core.md'] = core.encode()
     outputs['dist/chatgpt/PROJECT_INSTRUCTIONS.md'] = instructions
@@ -157,8 +165,17 @@ def render(root: Path = ROOT) -> dict[str, bytes]:
 
 
 def stale_files(root: Path, outputs: dict[str, bytes]) -> list[str]:
-    return [name for name, data in outputs.items()
-            if not (root / name).is_file() or (root / name).read_bytes() != data]
+    stale = [name for name, data in outputs.items()
+             if not (root / name).is_file() or (root / name).read_bytes() != data]
+    # Removed modules and obsolete archives must not silently remain in a release.
+    allowed = set(outputs) | {REFS + 'study-time-model.md'}
+    for directory in ['dist', REFS]:
+        for path in (root / directory).rglob('*'):
+            if path.is_file():
+                name = path.relative_to(root).as_posix()
+                if name not in allowed:
+                    stale.append(name)
+    return sorted(set(stale))
 
 
 def main() -> int:
@@ -168,6 +185,9 @@ def main() -> int:
     try:
         outputs = render()
         stale = stale_files(ROOT, outputs)
+        extra = [name for name in stale if name not in outputs]
+        if extra:
+            raise ValueError('Unexpected managed files; review and remove obsolete files manually: ' + ', '.join(extra))
         if args.check:
             if stale:
                 print('STALE:\n' + '\n'.join(stale), file=sys.stderr)

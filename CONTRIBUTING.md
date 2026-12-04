@@ -5,7 +5,7 @@
 1. 통합 학습 규칙은 [core](skills/learning-lab/references/learning-lab-core.md)를 수정합니다. 단순 reference 수정은 다음 빌드에서 사라집니다.
 2. 플랫폼 정보는 공식 문서 URL과 확인 날짜를 [official-sources](docs/official-sources.md)에 기록합니다.
 3. 동작이 바뀌면 [행동 테스트](tests/instruction-test-cases.md)와 CHANGELOG를 함께 수정합니다. 실제 실행 결과와 기대 동작을 구분합니다.
-4. `python3 scripts/build.py`, `python3 scripts/validate.py`, `python3 -m unittest discover -s tests -p 'test-*.py'`를 실행합니다.
+4. `python3 scripts/build.py`, `python3 scripts/validate.py`, `python3 tests/test-tooling.py`를 실행합니다.
 5. PR에는 문제·변경 후 행동·실행한 검증·남은 한계를 적습니다.
 
 MAJOR는 핵심 아키텍처 또는 호환성 변경, MINOR는 학습 기능·전략 추가, PATCH는 오류·문서·세부 규칙 보완에 사용합니다. `VERSION` 갱신 후 빌드하고 플랫폼 지침의 버전도 확인합니다.
