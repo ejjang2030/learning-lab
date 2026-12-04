@@ -1,0 +1,17 @@
+{
+  "package_version": "3.1.0",
+  "sources": [
+    {
+      "original_filename": "집중도_숙련도_학습유형_공부시간_예측_공식.md",
+      "archive": "docs/source-archive/study-time-model-original.md",
+      "sha256": "a6f3032a8f736e84d07ff7bba833864a3c0635ce929b1e24456e854ba56ec550",
+      "canonical": "skills/learning-lab/references/study-time-model.md"
+    },
+    {
+      "original_filename": "학습-실험실-3.1-AI-통합지침.md",
+      "archive": "docs/source-archive/learning-lab-3.1-original.md",
+      "sha256": "5a48887998ea69af1d0101011e4490e3cac069907b10ae9a43e903013e010aba",
+      "canonical": "skills/learning-lab/references/learning-lab-core.md"
+    }
+  ]
+}

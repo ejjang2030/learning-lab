@@ -1,0 +1,56 @@
+# 가상 세션 구조. 실제 개인 기록은 private/ 등 별도 공간에 보관한다.
+# null은 아직 측정/입력되지 않았음을 뜻한다. 0이나 실패와 다르다.
+session:
+  id: "demo-session"
+  record_type: "fictional-template"
+  learning_lab_version: null  # 사용한 VERSION 값을 기록
+  date: null
+  started_at: null
+  ended_at: null
+  timezone: null
+  location: null
+  topic: "구면좌표계 미소 면적벡터"
+  keywords: ["법선", "면적벡터", "구면좌표"]
+  learning_purpose: "이해"
+  primary_competency: "개념적 학습"
+  secondary_competencies: ["절차적 학습"]
+  information_types: ["수치·공식·규칙형", "공간·좌표·배치형"]
+  task_labels: ["공식 유도 및 증명"]
+  target_depth: "적용"  # Bloom 깊이; 수행 숙련도와 별개
+  prior_knowledge_evidence: []
+  cognitive_state: "미측정"
+  mastery_level: null  # 검증 근거가 있을 때 0~6
+  learning_status: "학습 예정"
+  method: "자기 설명과 독립 문제풀이"
+  estimates:
+    unit: "hours"
+    assumptions: []
+    optimistic: null
+    baseline: null
+    conservative: null
+    actual_focus_density: null  # 사용자 직접 평가 1~10
+  time_by_activity_sec:
+    theory: null
+    concept: null
+    derivation: null
+    problem_solving: null
+    error_analysis: null
+    remediation: null
+    review: null
+    practice: null
+  before_assessment: null
+  after_assessment: null
+  learner_confidence: null  # 직접 선택한 0~100%
+  attempts: []
+  metrics:
+    learning_progress_pct: null
+    competency_achievement_pct: null
+    assessment_coverage_pct: null
+    correctness_pct: null
+    delayed_retention_pct: null
+    numerator_denominator_evidence: []
+  next_review_date: null
+  delayed_retrieval_results: []
+  forecast_error_hours: null
+  next_strategy: null
+  storage_status: "not-confirmed"  # 파일 양식을 제공한 것과 실제 저장을 구분

@@ -1,0 +1,46 @@
+# 가상 세부 능력 추적. 인지 상태, Bloom, 수행 숙련도, 진행 상태를 합치지 않는다.
+tracking:
+  record_type: "fictional-template"
+  goals:
+    - id: "demo-vector-dot"
+      concept: "벡터 내적"
+      prerequisites: []
+      primary_competency: "개념적 학습"
+      secondary_competencies: ["절차적 학습"]
+      information_types: ["수치·공식·규칙형"]
+      target_depth: "적용"
+      cognitive_state: "미측정"  # 완벽 이해 | 단순 암기 | 모호함 | 미숙지 | 미측정
+      mastery_level: null  # 0 미학습, 1 인지, 2 이해, 3 기본 적용, 4 응용, 5 종합, 6 장기 독립 숙달
+      learning_status: "학습 예정"
+      weight: 1  # 평가 전에 설정
+      verified_achievement: null
+      evidence: []
+      independent_performance: null
+      verified_hint_usage: null
+      transfer_result: null
+      delayed_retrieval:
+        assessed_at: null
+        successful_items: null
+        reassessed_items: null
+        retention_pct: null
+      confidence: null
+      next_review_date: null
+  metrics:
+    completed_scope: null
+    total_scope: null
+    learning_progress_pct: null
+    verified_goal_weight: null
+    total_goal_weight: 1
+    competency_achievement_pct: null
+    assessed_goals: null
+    total_goals: 1
+    assessment_coverage_pct: null
+    correct_answers: null
+    assessed_questions: null
+    correctness_pct: null
+  supplementary_attempts: []  # 전체 범위 진도 분리
+  learning_roi:
+    comparable_before_after_evidence: []
+    verified_competency_gain: null
+    invested_hours: null
+    value: null

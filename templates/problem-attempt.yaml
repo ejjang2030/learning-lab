@@ -1,0 +1,39 @@
+# 원문 45.2 및 49.7의 필드를 연결한 가상 제출 구조.
+# null은 미입력/미측정, false는 실제로 확인된 경우에만 사용한다.
+solution:
+  problem_id: "demo-ohm-001"
+  pages:
+    - page: 1
+      strokes: []
+      highlights: []
+      shapes: []
+      texts: []
+  final_answer: null
+  confidence: null
+  hint_usage: null
+  measured_solve_time_sec: null
+  submit_status: "draft"
+  undo_redo_history_available: false
+attempt:
+  problem_id: "demo-ohm-001"
+  timestamp: null
+  unit: "옴의 법칙"
+  concepts: ["공식 선택", "계산", "단위"]
+  difficulty: "기본 적용"
+  correctness: "unanswered"  # correct | partial | wrong | unanswered | ungradable
+  confidence: null
+  measured_solve_time_sec: null
+  hint_usage: null
+  independent_solution: null
+  first_error_point: null
+  derived_errors: []
+  independent_errors: []
+  error_tags: []
+  remediation: []
+  followup_problem_ids: []
+  return_problem_id: null  # 보충 후 원문제 또는 동등 변형으로 복귀
+  recheck_result: null
+  mastery_before: null
+  mastery_after: null
+  evidence: []
+  unreadable_regions: []
